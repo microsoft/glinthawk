@@ -5,4 +5,4 @@ mdurl==0.1.2
 protobuf==5.26.1
 Pygments==2.17.2
 rich==13.7.1
-sentencepiece==0.2.0
+sentencepiece==0.2.1
